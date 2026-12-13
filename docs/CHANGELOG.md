@@ -3,6 +3,7 @@
 ## Table of contents
 
 - [[Unreleased]](#unreleased)
+- [[1.5.2] - 2026-12-13](#152---2026-12-13)
 - [[1.5.1] - 2026-11-26](#151---2026-11-26)
 - [[1.5.0] - 2026-11-23](#150---2026-11-23)
 - [[1.4.1] - 2026-11-19](#141---2026-11-19)
@@ -20,6 +21,8 @@
 - [[1.0.0] - 2026-10-08](#100---2026-10-08)
 
 ## [Unreleased]
+
+## [1.5.2] - 2026-12-13
 
 ### Changed
 
@@ -184,7 +187,8 @@ Dependency refresh (bundle and demos), php-cs-fixer ParallelConfig(2). See [UPGR
 - Flex recipe with a generated `ALTCHA_HMAC_SIGNATURE`.
 - ALTCHA v3 key-derivation algorithms per profile: `PBKDF2` (default), `SHA`, `ARGON2ID` (`ext-sodium`), `SCRYPT` (`ext-scrypt`), with bounded `cost` / `memory_cost` / `parallelism`; Argon2id/Scrypt widget workers published under `public/workers/`.
 
-[Unreleased]: https://github.com/nowo-tech/AltchaTypeBundle/compare/v1.5.1...HEAD
+[Unreleased]: https://github.com/nowo-tech/AltchaTypeBundle/compare/v1.5.2...HEAD
+[1.5.2]: https://github.com/nowo-tech/AltchaTypeBundle/compare/v1.5.1...v1.5.2
 [1.5.1]: https://github.com/nowo-tech/AltchaTypeBundle/compare/v1.5.0...v1.5.1
 [1.5.0]: https://github.com/nowo-tech/AltchaTypeBundle/compare/v1.4.1...v1.5.0
 [1.4.1]: https://github.com/nowo-tech/AltchaTypeBundle/compare/v1.4.0...v1.4.1
