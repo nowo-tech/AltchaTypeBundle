@@ -8,6 +8,7 @@
 - [Stimulus (optional)](#stimulus-optional)
 - [Validation outside forms](#validation-outside-forms)
 - [Using it from a DDD / hexagonal application](#using-it-from-a-ddd--hexagonal-application)
+  - [Known limitations](#known-limitations)
 - [Challenge route security](#challenge-route-security)
 - [Translations](#translations)
 - [Browser console](#browser-console)

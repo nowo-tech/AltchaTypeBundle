@@ -1,10 +1,10 @@
 # Code inventory — AltchaTypeBundle baseline (001)
 
-Last audited: 2026-11-25
+Last audited: 2026-12-30
 
-Scope: every file under `src/` loaded by integrators or the runtime. Co-located Vitest specs (`*.test.ts`, 4 files) are **excluded** (they are tests, covered by `vitest.config.ts`). Build outputs are documented as outputs of named sources (`FR-BUILD-*`).
+Scope: every file under `src/` loaded by integrators or the runtime. Co-located Vitest specs (`*.test.ts`, 6 files) are **excluded** from the total (they are tests; they are listed in [Vitest specs](#vitest-specs-not-counted) for traceability). Build outputs are documented as outputs of named sources (`FR-BUILD-*`).
 
-Audit command: `find src -type f ! -name '*.test.ts' | wc -l` → **47**.
+Audit command: `git ls-files src | grep -v '\.test\.ts$' | wc -l` → **47** (53 tracked files minus 6 Vitest specs).
 
 ## Bundle and DI
 
@@ -102,6 +102,17 @@ Audit command: `find src -type f ! -name '*.test.ts' | wc -l` → **47**.
 | `src/Resources/public/altcha-type.css` (from `assets/css/altcha-type.css`) | Build outputs | FR-BUILD-1 |
 | `src/Resources/public/workers/argon2id.js` (from `altcha/dist/workers/`) | Build outputs | FR-BUILD-2 |
 | `src/Resources/public/workers/scrypt.js` (from `altcha/dist/workers/`) | Build outputs | FR-BUILD-2 |
+
+## Vitest specs (not counted)
+
+| Test file | Requirement ID(s) covered |
+| --- | --- |
+| `src/Resources/assets/controllers/altcha_type_controller.test.ts` | FR-ASSET-2 |
+| `src/Resources/assets/src/altcha-type-lib.test.ts` | FR-ASSET-1 |
+| `src/Resources/assets/src/altcha-type.test.ts` | FR-ASSET-3 |
+| `src/Resources/assets/src/altcha-workers.test.ts` | FR-ASSET-5 |
+| `src/Resources/assets/src/logger-once.test.ts` | FR-ASSET-4 |
+| `src/Resources/assets/src/logger.test.ts` | FR-ASSET-4 |
 
 ## Coverage summary
 
